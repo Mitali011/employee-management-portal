@@ -28,7 +28,7 @@ This project allows users to perform CRUD operations and search employees effici
 ## ⚙️ Setup & Run Instructions
 
 ### 1. Clone the repository
-git clone <your-repo-link> cd employee-management-portal
+git clone <https://github.com/Mitali011/employee-management-portal> cd employee-management-portal
 
 ### 2. Run Backend
 cd backend ./gradlew bootRun
